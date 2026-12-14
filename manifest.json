@@ -1,0 +1,22 @@
+
+{
+  "name": "WORVIA",
+  "short_name": "WORVIA",
+  "description": "Your World, Simplified",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#101a2b",
+  "theme_color": "#101a2b",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
